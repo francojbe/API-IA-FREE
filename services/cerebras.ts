@@ -11,7 +11,7 @@ export const cerebrasService: AIService = {
     }
 
     const options: any = {
-      model: "llama-3.3-70b",
+      model: "gpt-oss-120b",
       messages,
       stream: true,
     };

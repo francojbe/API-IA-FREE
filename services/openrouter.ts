@@ -1,9 +1,7 @@
 import type { AIService, ChatMessage } from '../types';
 
 const FREE_MODELS = [
-    'meta-llama/llama-3.3-70b-instruct:free',
-    'google/gemini-2.0-flash-exp:free',
-    'mistralai/mistral-small-3.1-24b-instruct:free'
+    'openrouter/free'
 ];
 
 export const openRouterService: AIService = {
